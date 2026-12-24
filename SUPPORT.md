@@ -22,9 +22,9 @@ Rumio 是个人媒体库播放器，可连接你自己的 Emby、Jellyfin 和 Pl
 
 ### 反馈问题
 
-请写明设备型号、系统和 App 版本，以及操作步骤。GitHub 上的内容所有人可见，请不要写服务器地址、账号、密码，截图也请先遮住这些信息。
+请写明设备型号、系统和 App 版本，以及操作步骤。Discord 和 GitHub 上的内容其他人都能看到，请不要写服务器地址、账号、密码，截图也请先遮住这些信息。
 
-[提交反馈](https://github.com/Oheyu99/rumio-legal/issues/new) [发邮件](mailto:custo20008@gmail.com)
+[加入 Discord](https://discord.gg/fPgvMSJcT) [提交反馈](https://github.com/Oheyu99/rumio-legal/issues/new) [发邮件](mailto:custo20008@gmail.com)
 
 ---
 
@@ -50,8 +50,8 @@ In Files, open On My iPhone → Rumio → Fonts and add ttf, otf, or ttc fonts.
 
 ### Send feedback
 
-Include your device, system and app versions, and the steps to reproduce. GitHub posts are public, so leave out server addresses, accounts, and passwords, and cover them in screenshots.
+Include your device, system and app versions, and the steps to reproduce. Discord and GitHub posts are visible to others, so leave out server addresses, accounts, and passwords, and cover them in screenshots.
 
-[Open an issue](https://github.com/Oheyu99/rumio-legal/issues/new) [Email us](mailto:custo20008@gmail.com)
+[Join Discord](https://discord.gg/fPgvMSJcT) [Open an issue](https://github.com/Oheyu99/rumio-legal/issues/new) [Email us](mailto:custo20008@gmail.com)
 
 [隐私政策 / Privacy Policy](./PRIVACY.md)
