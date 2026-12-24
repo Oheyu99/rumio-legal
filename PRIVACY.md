@@ -10,7 +10,7 @@ Rumio 没有自建账号，也不收集你的观影记录、搜索历史、服�
 
 ### 2. 数据存在哪里
 
-服务器凭据、令牌和自定义 API 密钥加密保存在设备的系统钥匙串里，不会发送给开发者。播放偏好保存在本机。
+服务器凭据、令牌和自定义 API 密钥加密保存在设备的系统钥匙串里，不会发送给开发者。播放偏好保存在本机。诊断日志也只保存在本机，会自动隐藏服务器地址、令牌和文件名，只有你主动发送时开发者才会收到。
 
 ### 3. iCloud 同步
 
@@ -44,7 +44,7 @@ Rumio has no account system of its own and does not collect your watch history, 
 
 ### 2. Where data is stored
 
-Server credentials, tokens, and custom API keys are encrypted in the system Keychain on your device and are never sent to the developer. Playback preferences stay on your device.
+Server credentials, tokens, and custom API keys are encrypted in the system Keychain on your device and are never sent to the developer. Playback preferences stay on your device. Diagnostic logs also stay there, with server addresses, tokens, and file names hidden automatically. The developer receives them only if you send them.
 
 ### 3. iCloud sync
 
