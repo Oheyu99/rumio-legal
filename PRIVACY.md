@@ -1,25 +1,67 @@
-# Rumio Privacy Policy / 隐私政策
+# Rumio
 
-**Effective Date / 生效日期:** December 16, 2026
+## 隐私政策
 
-## English
+生效日期：2026 年 12 月 24 日
 
-Rumio is a client-only media player designed for your personal Emby, Jellyfin, Plex, WebDAV, and SMB servers as well as local video files.
+### 1. 我们收集什么
 
-- **No Data Collection:** Rumio does not collect, track, sell, or share your personal information, watch history, search queries, or media server addresses.
-- **Local Storage Only:** Server credentials, tokens, and custom API keys are stored encrypted in your device's system Keychain and are never transmitted to the developer.
-- **Optional iCloud Sync:** When enabled, only non-sensitive appearance and playback preferences sync via your personal Apple iCloud account.
-- **In-App Purchases:** Subscriptions and lifetime purchases are processed exclusively by Apple StoreKit.
-- **Contact:** custo20008@gmail.com
+Rumio 没有自建账号，也不收集你的观影记录、搜索历史、服务器地址或个人身份信息。
+
+### 2. 数据存在哪里
+
+服务器凭据、令牌和自定义 API 密钥加密保存在设备的系统钥匙串里，不会发送给开发者。播放偏好保存在本机。
+
+### 3. iCloud 同步
+
+可选功能。开启后通过你自己的 iCloud 同步外观、播放与字幕等偏好，不包含服务器地址和登录凭据。
+
+### 4. 第三方服务
+
+使用 TMDB、弹幕服务、网盘或自定义 AI 接口时，设备会直接向相应服务发送完成请求所需的信息，例如片名、季集或字幕文本。开发者不会收到这些数据，相应服务的隐私政策适用。TMDB 图片无法直接加载时，会改由公共图片服务 i0.wp.com 或 wsrv.nl 获取。
+
+### 5. 购买
+
+订阅与买断由 Apple 处理，开发者无法看到你的支付信息。
+
+### 6. 政策更新
+
+政策有变化时会更新本页和生效日期。
+
+### 7. 联系我们
+
+custo20008@gmail.com
 
 ---
 
-## 简体中文
+## Privacy Policy
 
-Rumio 仅作为本地及私人媒体库播放客户端，不提供任何影视内容源，也不自建账号系统：
+Effective December 24, 2026
 
-- **不收集用户数据：** Rumio 不收集、不追踪、不上传你的观影记录、搜索历史、服务器地址或任何个人身份信息。
-- **凭据仅存本机：** 媒体服务器登录凭据与自定义 API 密钥仅加密保存在本机系统钥匙串（Keychain）中。
-- **可选 iCloud 同步：** 开启后仅通过你本人的 Apple iCloud 同步外观、播放与字幕偏好，不包含服务器和账号信息。
-- **内购与订阅：** 由 Apple App Store / StoreKit 官方处理，开发者无法获取你的支付卡信息。
-- **联系邮箱：** custo20008@gmail.com
+### 1. What we collect
+
+Rumio has no account system of its own and does not collect your watch history, searches, server addresses, or personal information.
+
+### 2. Where data is stored
+
+Server credentials, tokens, and custom API keys are encrypted in the system Keychain on your device and are never sent to the developer. Playback preferences stay on your device.
+
+### 3. iCloud sync
+
+Optional. When on, appearance, playback, and subtitle preferences sync through your own iCloud. Server addresses and credentials are not included.
+
+### 4. Third-party services
+
+When you use TMDB, a comment service, a cloud drive, or a custom AI service, your device sends that service the information needed for the request, such as a title, episode, or subtitle text. The developer does not receive this data. That service's privacy policy applies. If a TMDB image cannot load directly, it is fetched through the public image services i0.wp.com or wsrv.nl.
+
+### 5. Purchases
+
+Subscriptions and one-time purchases are handled by Apple. The developer cannot see your payment details.
+
+### 6. Changes
+
+We will update this page and the effective date when the policy changes.
+
+### 7. Contact
+
+custo20008@gmail.com
