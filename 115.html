@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <title>返回 Rumio</title>
+  <style>body { font: 17px system-ui, sans-serif; text-align: center; padding: 4rem 1.5rem; color-scheme: light dark }</style>
+</head>
+<body>
+  <p id="text">正在返回 Rumio…</p>
+  <p><a id="open" hidden>打开 Rumio</a></p>
+  <script>
+    const from = new URLSearchParams(location.search), to = new URLSearchParams()
+    for (const name of ['code', 'state']) if (from.get(name)) to.set(name, from.get(name))
+    // 授权码不留在地址栏和历史记录里
+    history.replaceState(null, '', location.pathname)
+    if (to.has('state')) {
+      const link = document.getElementById('open')
+      link.href = 'rumio://cloud115?' + to
+      link.hidden = false
+      location.replace(link.href)
+    } else document.getElementById('text').textContent = '请从 Rumio 里登录 115 网盘。'
+  </script>
+</body>
+</html>
