@@ -20,6 +20,10 @@ Rumio 是个人媒体库播放器，可连接你自己的 Emby、Jellyfin 和 Pl
 
 打开「文件 → 我的 iPhone → Rumio → Fonts」，放入 ttf、otf 或 ttc 字体。
 
+### Trakt 同步
+
+TestFlight 测试版可以连接 Trakt，同步观看记录和待看。Rumio uses Trakt but is not endorsed or certified by Trakt.
+
 ### 反馈问题
 
 请写明设备型号、系统和 App 版本，以及操作步骤。Discord 和 GitHub 上的内容其他人都能看到，请不要写服务器地址、账号、密码，截图也请先遮住这些信息。
@@ -49,6 +53,10 @@ Try another route or a lower quality. 4K, HDR, and Dolby Vision results depend o
 ### Custom subtitle fonts
 
 In Files, open On My iPhone → Rumio → Fonts and add ttf, otf, or ttc fonts.
+
+### Trakt sync
+
+TestFlight builds can connect to Trakt to sync your watch history and watchlist. Rumio uses Trakt but is not endorsed or certified by Trakt.
 
 ### Send feedback
 

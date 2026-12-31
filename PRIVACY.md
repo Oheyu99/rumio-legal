@@ -2,7 +2,7 @@
 
 ## 隐私政策
 
-生效日期：2026 年 12 月 27 日
+生效日期：2026 年 12 月 31 日
 
 适用于 iPhone、iPad、Mac 与 Apple TV 上的 Rumio。
 
@@ -32,6 +32,8 @@ Rumio 没有自建账号。开发者不收集你的观影记录、搜索历史�
 
 在 iPhone 和 iPad 上用 Plex 账号登录时，设备直接连接 plex.tv 完成登录并获取服务器列表，请求附带随机生成的应用标识，受 Plex 的隐私政策约束。
 
+连接 Trakt 或 Simkl 后（目前只在 TestFlight 测试版提供），设备直接与你连接的服务通信。登录在该服务的网页上完成，Rumio 看不到你的密码。Trakt 登录后会经过本网站上的跳转页返回 Rumio，该网页不保存也不上传授权信息。授权令牌只存入本机钥匙串，不随 iCloud 同步。默认会把你播放的影片或剧集标识、季号和集号、播放进度发给已连接的服务，可以在设置里分别关闭。导入观看记录或打开待看同步时，会读取你在该服务上的记录，并修改该服务、本机待看或媒体服务器上对应的内容。打开 Simkl 待看同步时，本机会保存一份你的 Simkl 片库副本，关闭同步或断开连接时删除。断开连接会删除本机令牌，并请该服务撤销授权。已同步的内容需要在该服务的网站上删除。该服务的隐私政策适用。没有连接的服务不会收到任何信息。
+
 开发者不会收到以上数据。
 
 ### 5. 购买
@@ -50,7 +52,7 @@ custo20008@gmail.com
 
 ## Privacy Policy
 
-Effective December 27, 2026
+Effective December 31, 2026
 
 Applies to Rumio on iPhone, iPad, Mac, and Apple TV.
 
@@ -79,6 +81,8 @@ When you browse, search, and play, your device connects directly to the Emby, Je
 When you use a danmaku service or a custom AI endpoint, your device sends the information needed for the request, such as titles, episode numbers or subtitle text, directly to that service, subject to its privacy policy.
 
 When you sign in with a Plex account on iPhone or iPad, your device connects directly to plex.tv to sign in and get your server list. Requests include a randomly generated app identifier. Plex’s privacy policy applies.
+
+After you connect Trakt or Simkl (currently available only in TestFlight builds), your device communicates directly with the services you connect. You sign in on each service’s own website, and Rumio never sees your password. After you sign in to Trakt, a redirect page on this website returns you to Rumio. That page does not store or upload authorization details. Authorization tokens are stored only in the keychain on this device and do not sync through iCloud. By default, identifiers for the movies and shows you play, season and episode numbers, and your playback progress are sent to the connected services. You can turn this off for each service in Settings. When you import watch history or turn on watchlist sync, Rumio reads your records on that service and updates the matching items on the service, in the watchlist on this device, or on your media server. While Simkl watchlist sync is on, a copy of your Simkl library is kept on this device. It is deleted when you turn off sync or disconnect. Disconnecting deletes the tokens on this device and asks the service to revoke access. Content already synced must be deleted on that service’s website. Each service’s privacy policy applies. Services you have not connected receive nothing.
 
 The developer does not receive any of this data.
 
